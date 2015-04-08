@@ -1,3 +1,3 @@
 The GoogleCodeExporter exported the wiki somewhere else:
 
-https://github.com/fenner/pupu/blob/wiki/
+https://github.com/fenner/pupu/tree/wiki
